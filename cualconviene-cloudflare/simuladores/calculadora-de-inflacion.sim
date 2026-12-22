@@ -1,0 +1,7 @@
+{"id":"inflacion","nombre":"Inflación","titulo":"Calculadora de inflación: cuánto pierde tu dinero","descripcion":"Calculá cuánto poder de compra pierde tu dinero con la inflación que estimes y cuánto necesitarías en el futuro.",
+"campos":[["m","Dinero de hoy",1000],["i","Inflación anual estimada (%)",5],["a","Años",10]],
+"texto":"La inflación la elegís vos: usá el dato oficial de tu país como referencia. No es una proyección."}
+---
+if(x.a>100)return null;
+const f=Math.pow(1+x.i/100,x.a);
+return [`Para comprar lo mismo necesitarías ${fmt(x.m*f)}.`,[["Poder de compra que queda",x.m/f],["Dinero de hoy",x.m],["Necesario en el futuro",x.m*f]]];

@@ -1,0 +1,8 @@
+{"id":"meta","nombre":"Meta de ahorro","titulo":"¿Cuánto ahorrar por mes para llegar a tu meta?","descripcion":"Calculá el ahorro mensual que necesitás para alcanzar un monto en el plazo que elijas.",
+"campos":[["g","Monto que querés juntar",5000],["c","Lo que ya tenés",500],["t","Rendimiento anual esperado (%)",3],["n","Plazo en meses",24]],
+"texto":"Poné una meta concreta y un plazo realista. Si el aporte no entra en tu presupuesto, probá con más meses."}
+---
+if(x.n<1||x.n>600)return null;
+const r=mes(x.t),f=Math.pow(1+r,x.n),falta=Math.max(x.g-x.c*f,0);
+const m=r?falta*r/(f-1):falta/x.n;
+return [`Necesitás ahorrar ${fmt(m)} por mes.`,[["Aporte mensual",m]]];

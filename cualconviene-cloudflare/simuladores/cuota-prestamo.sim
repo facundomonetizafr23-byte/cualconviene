@@ -1,0 +1,7 @@
+{"id":"prestamo","nombre":"Cuota de préstamo","titulo":"Simulador de préstamos: calculá tu cuota mensual","descripcion":"Calculá la cuota mensual de un préstamo personal, de auto o hipotecario y cuánto pagás de interés en total.",
+"campos":[["p","Monto del préstamo",10000],["t","Tasa efectiva anual (%)",18],["n","Plazo en meses",36]],
+"texto":"Cuota fija (sistema francés). No incluye seguros, comisiones ni impuestos, así que compará también el costo financiero total."}
+---
+if(x.n<1||x.n>600||x.p<=0)return null;
+const r=mes(x.t),c=r?x.p*r/(1-Math.pow(1+r,-x.n)):x.p/x.n;
+return [`Tu cuota sería de ${fmt(c)} por mes.`,[["Monto pedido",x.p],["Interés total",c*x.n-x.p],["Total a pagar",c*x.n]]];

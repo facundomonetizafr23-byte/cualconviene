@@ -1,0 +1,95 @@
+{
+ "Argentina": {
+  "inflacion": 31.9,
+  "periodo": "2026-11",
+  "fuente": "https://www.abc.com.py/economia/2026/12/19/paraguay-registra-la-tercera-inflacion-mas-reducida-de-la-region-con-22/"
+ },
+ "Bolivia": {
+  "inflacion": 7.83,
+  "periodo": "2026-11",
+  "fuente": "https://www.abc.com.py/economia/2026/12/19/paraguay-registra-la-tercera-inflacion-mas-reducida-de-la-region-con-22/"
+ },
+ "Chile": {
+  "inflacion": 4.8,
+  "periodo": "2026-11",
+  "fuente": "https://www.bloomberglinea.com/latinoamerica/asi-cerro-la-inflacion-de-noviembre-2026-en-america-latina-de-mexico-a-argentina/"
+ },
+ "Colombia": {
+  "inflacion": 6.62,
+  "periodo": "2026-11",
+  "fuente": "https://www.bloomberglinea.com/latinoamerica/asi-cerro-la-inflacion-de-noviembre-2026-en-america-latina-de-mexico-a-argentina/"
+ },
+ "Costa Rica": {
+  "inflacion": 0.78,
+  "periodo": "2026-11",
+  "fuente": "https://www.infobae.com/america/agencias/2026/12/08/costa-rica-registra-inflacion-interanual-de-078-y-se-mantiene-fuera-de-la-meta-oficial/"
+ },
+ "Cuba": {},
+ "Ecuador": {
+  "inflacion": 2.0,
+  "periodo": "2026-11",
+  "fuente": "https://revistamercado.do/market-brief/finanzas/la-inflacion-de-america-latina-en-noviembre-donde-subieron-mas-los-precios-y-como-queda-rd/"
+ },
+ "El Salvador": {
+  "inflacion": 4.03,
+  "periodo": "2026-11",
+  "fuente": "https://revistamercado.do/market-brief/finanzas/la-inflacion-de-america-latina-en-noviembre-donde-subieron-mas-los-precios-y-como-queda-rd/"
+ },
+ "España": {
+  "inflacion": 4.0,
+  "periodo": "2026-11",
+  "fuente": "https://www.ine.es/dyngs/Prensa/IPC1126.pdf"
+ },
+ "Estados Unidos": {
+  "inflacion": 3.7,
+  "periodo": "2026-11",
+  "fuente": "https://www.bls.gov/cpi/"
+ },
+ "Guatemala": {
+  "inflacion": 3.75,
+  "periodo": "2026-11",
+  "fuente": "https://revistamercado.do/market-brief/finanzas/la-inflacion-de-america-latina-en-noviembre-donde-subieron-mas-los-precios-y-como-queda-rd/"
+ },
+ "Honduras": {
+  "inflacion": 6.61,
+  "periodo": "2026-11",
+  "fuente": "https://revistamercado.do/market-brief/finanzas/la-inflacion-de-america-latina-en-noviembre-donde-subieron-mas-los-precios-y-como-queda-rd/"
+ },
+ "México": {
+  "inflacion": 3.88,
+  "periodo": "2026-11",
+  "fuente": "https://www.bloomberglinea.com/latinoamerica/asi-cerro-la-inflacion-de-noviembre-2026-en-america-latina-de-mexico-a-argentina/"
+ },
+ "Nicaragua": {
+  "inflacion": 4.1,
+  "periodo": "2026-11",
+  "fuente": "https://hch.tv/slug-inflacion-en-honduras-noviembre-2026/"
+ },
+ "Panamá": {},
+ "Paraguay": {
+  "inflacion": 2.2,
+  "periodo": "2026-11",
+  "fuente": "https://www.abc.com.py/economia/2026/12/19/paraguay-registra-la-tercera-inflacion-mas-reducida-de-la-region-con-22/"
+ },
+ "Perú": {
+  "inflacion": 6.27,
+  "periodo": "2026-11",
+  "fuente": "https://www.bloomberglinea.com/latinoamerica/asi-cerro-la-inflacion-de-noviembre-2026-en-america-latina-de-mexico-a-argentina/"
+ },
+ "Puerto Rico": {},
+ "República Dominicana": {
+  "inflacion": 4.91,
+  "periodo": "2026-11",
+  "fuente": "https://revistamercado.do/market-brief/finanzas/la-inflacion-de-america-latina-en-noviembre-donde-subieron-mas-los-precios-y-como-queda-rd/"
+ },
+ "Uruguay": {
+  "inflacion": 5.04,
+  "periodo": "2026-11",
+  "fuente": "https://www.bloomberglinea.com/latinoamerica/asi-cerro-la-inflacion-de-noviembre-2026-en-america-latina-de-mexico-a-argentina/"
+ },
+ "Venezuela": {
+  "inflacion": 306.8,
+  "periodo": "2026-11",
+  "fuente": "https://www.bloomberglinea.com/latinoamerica/asi-cerro-la-inflacion-de-noviembre-2026-en-america-latina-de-mexico-a-argentina/"
+ }
+}

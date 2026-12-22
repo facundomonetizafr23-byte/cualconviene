@@ -1,0 +1,18 @@
+
+:root{--bg:#f3f6fb;--card:#fff;--tx:#14213d;--mu:#526079;--ac:#2443c7;--ok:#0b7a53;--ln:#ccd5e6;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1729;--card:#18233a;--tx:#eef2fb;--mu:#a9b5cc;--ac:#93a8ff;--ok:#5fd3a6;--ln:#33415f;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.6 system-ui,sans-serif}
+main,header,footer{max-width:760px;margin:auto;padding:16px}h1{font-size:clamp(2rem,7vw,3.2rem);line-height:1.1;margin:24px 0 8px}
+a{color:var(--ac)}nav{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+button{font:inherit;padding:8px 14px;border:2px solid var(--ac);border-radius:6px;background:none;color:var(--ac);cursor:pointer}
+button[aria-pressed=true]{background:var(--ac);color:var(--card)}
+.sim{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:18px}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}label{font-size:.9rem;color:var(--mu)}
+input{display:block;width:100%;font:inherit;padding:8px;border:1px solid var(--ln);border-radius:6px;background:var(--bg);color:var(--tx)}
+#v{font-size:1.5rem;font-weight:700;color:var(--ok);line-height:1.3}
+.bar{height:14px;background:var(--ac);border-radius:3px;margin-bottom:10px}
+.ad{display:none;margin:24px 0;min-height:100px}small{color:var(--mu)}section{margin-top:40px}
+nav a{padding:8px 14px;border:2px solid var(--ac);border-radius:6px;text-decoration:none}nav a[aria-current]{background:var(--ac);color:var(--card)}.logo{font-weight:800;font-size:1.3rem;text-decoration:none}header{border-bottom:1px solid var(--ln)}h2{line-height:1.25;margin-top:28px}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+details{border-bottom:1px solid var(--ln);padding:10px 0}summary{cursor:pointer;font-weight:600}footer{margin-top:40px;border-top:1px solid var(--ln)}footer a{margin-left:10px}.bar{max-width:100%}
+@media(max-width:600px){header nav{flex-wrap:nowrap;overflow-x:auto;margin:10px 0 0;padding-bottom:6px}header nav a{white-space:nowrap}h1{font-size:1.8rem}}
+select{display:block;width:100%;font:inherit;padding:8px;border:1px solid var(--ln);border-radius:6px;background:var(--bg);color:var(--tx)}

@@ -1,0 +1,10 @@
+{"id":"tarjeta","nombre":"Deuda de tarjeta","titulo":"Deuda de tarjeta: ¿en cuánto tiempo la pagás?","descripcion":"Calculá cuántos meses tardás en pagar la deuda de tu tarjeta con un pago fijo y cuánto te cuesta en intereses.",
+"campos":[["d","Deuda actual",2000],["t","Tasa efectiva anual (%)",60],["p","Pago fijo por mes",150]],
+"texto":"Supone que no hacés compras nuevas y que la tasa no cambia."}
+---
+if(x.d<=0)return null;
+const r=mes(x.t);
+if(x.p<=x.d*r)return [`Con ese pago la deuda no baja. Tenés que pagar más de ${fmt(x.d*r)} por mes.`,[["Interés del primer mes",x.d*r],["Tu pago",x.p]]];
+let s=x.d,n=0,tot=0;while(s>0.005&&n<1200){s*=1+r;const g=Math.min(x.p,s);s-=g;tot+=g;n++}
+if(s>0.005)return ["Tardarías más de 100 años.",[["Deuda",x.d]]];
+return [`La pagás en ${n} ${n==1?"mes":"meses"}.`,[["Deuda",x.d],["Intereses",tot-x.d],["Total pagado",tot]]];

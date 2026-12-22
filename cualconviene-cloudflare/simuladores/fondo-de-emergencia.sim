@@ -1,0 +1,7 @@
+{"id":"fondo","nombre":"Fondo de emergencia","titulo":"Calculadora de fondo de emergencia","descripcion":"Calculá cuánto dinero reservar para imprevistos según tus gastos y cuánto tardarías en juntarlo.",
+"campos":[["g","Gastos esenciales por mes",1000],["n","Meses que querés cubrir",6],["c","Lo que ya tenés",1000],["m","Lo que podés ahorrar por mes",200]],
+"texto":"Una referencia habitual es cubrir de tres a seis meses de gastos esenciales. Con ingresos variables puede convenir más."}
+---
+const meta=x.g*x.n,falta=Math.max(meta-x.c,0);
+const t=!falta?"Ya tenés tu fondo completo.":x.m?`Te faltan ${fmt(falta)}: unos ${Math.ceil(falta/x.m)} meses.`:`Te faltan ${fmt(falta)}.`;
+return [t,[["Ya tenés",x.c],["Meta",meta]]];

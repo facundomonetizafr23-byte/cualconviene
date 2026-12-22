@@ -1,0 +1,8 @@
+{"id":"compuesto","nombre":"Interés compuesto","titulo":"Calculadora de interés compuesto con aportes","descripcion":"Calculá cuánto puede crecer tu ahorro con aportes mensuales y cuánto de ese total viene del rendimiento.",
+"campos":[["c","Capital inicial",1000],["m","Aporte mensual",100],["t","Rendimiento anual esperado (%)",6],["a","Años",10]],
+"texto":"El interés compuesto suma rendimientos sobre los rendimientos anteriores. El resultado supone una tasa constante, algo que una inversión real no garantiza."}
+---
+if(x.a<1||x.a>60)return null;
+const r=mes(x.t);let s=x.c;for(let i=0;i<x.a*12;i++)s=s*(1+r)+x.m;
+const puesto=x.c+x.m*x.a*12;
+return [`Podrías juntar ${fmt(s)}.`,[["Lo que ponés",puesto],["Total estimado",s]]];
